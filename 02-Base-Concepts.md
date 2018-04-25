@@ -75,9 +75,48 @@ Not every decision css makes about what style to apply is based sorely on specif
 One is Cascading.  Cascading is a concept completely related to how you write your css, meaning, the further down a declaration is in your stylesheet, the stronger it becomes.  
 And Inheritance means that if I had previously added some styles to a particular element, these won't disappear.  They will be part of the element forever because they start to inherit **everything** you throw at them.
 
-Let's check cascading in action from the same [codepen](https://codepen.io/juanfevasquez/pen/BxoLzR) I created
+Let's check cascading in action from the same [pen](https://codepen.io/juanfevasquez/pen/BxoLzR) I created earlier.
+```html
+<div>
+  <h2>Adding more frustration with Cascading and Inheritance</h2>
+  <p class="par">This should look red</p>
+  <p class="par">This should look green</p>
+  
+  But... why do they look italic?
+</div>
+```
 
+```css
+div p {
+  font-style: italic;
+  color: blue;
+}
 
+p.par {
+  color: yellow;
+}
+
+p.par:last-of-type {
+  color: green;
+}
+
+p.par {
+  color: red;
+}
+```
+
+The goal here is to make the first paragraph look red and the second green.
+We are focusing on the cascading effect so let's start with the first color assigned to the paragraph: blue.
+This color is overwritten by the next declaration p.par.  Sure, it has a higher specificity score, good thing you now understand specificity.  But bear with me please.
+The next declaration p.par:last-of-type has even more specificity so it is obvious that for the last paragraph element the color will be green.
+Next is p.par again, saying it should be red.  But it is repeated. And it has the same specificity than the previous p.par, who wins?  The one further down the cascade. It is red then!
+
+The same would happen if had the declarations separated on different <style> tags, check this [pen](https://codepen.io/juanfevasquez/pen/OZXYyX)
+
+## Inheritance
+As I mentioned, the elements start inheriting everything you throw at them.  So if there are several declarations that point to the same paragraph element, how can css decide what rule to apply?  Actually, what css has done is apply all the rules to the same element.  The final rule that applies is based on cascading and specificity.  That's why you see that one rule starts to cancel another rule until the one furthest down the stylesheet of the one with more specificity score, wins.
+
+![Inherited-rules-css](https://github.com/juanfevasquez/CssArchitecturePatternsForNg/blob/master/resources/inheritance-canceled-css.png)
 
 
 
