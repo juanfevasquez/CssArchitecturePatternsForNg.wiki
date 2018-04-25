@@ -19,5 +19,12 @@ What can we do then?
 
 The solution is to understand some concepts about css and then understand how Angular works with css.  This way we can use the libraries, frameworks and tools available in a very efficient way.  On top of this knowledge we add naming conventions and some way of organizing your css, and you end up with a very solid architecture for your css, turning your style management into a strength of your project.
 
+Our main concept to learn is specificity:
+
+## CSS Specificity.  
+
+
+
+
 
 [Next Chapter](https://github.com/juanfevasquez/CssArchitecturePatternsForNg/wiki/03-Naming-Conventions)
