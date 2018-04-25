@@ -22,4 +22,4 @@ Let's begin:
 * 04 - [ITCSS Architecture]()
 
 
-[Next: CSS base concepts]()
+[Next: CSS base concepts](https://github.com/juanfevasquez/CssArchitecturePatternsForNg/wiki/02-Base-Concepts)
