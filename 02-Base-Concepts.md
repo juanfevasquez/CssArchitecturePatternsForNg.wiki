@@ -24,6 +24,7 @@ Our main concept to learn is specificity:
 ## CSS Specificity.  
 
 Have you ever wondered how css makes the decision on what styles to apply when there are different declarations pointing to the same object?
+
 Let's see the following piece of html:
 ```html
 <ul class="menu-list">
@@ -38,6 +39,38 @@ Let's see the following piece of html:
   </li>
 </ul>
 ```
+We want to add some color to our .active link, and we have the following declarations.  Which one wins?
+```css
+.menu-list .menu-item .active {
+  color: green;
+}
+
+.menu-list li a.active {
+  color: red;
+}
+
+.menu-list li.menu-item a.active {
+  color: grey;
+}
+
+ul.menu-list a.active {
+  color: orange;
+}
+```
+
+You don't know the answer yet?  Don't worry, you'll understand why the color for the .active link will become **grey**
+
+When there are different declarations pointing to the same element, css has a decision to make. Css starts adding "points" to how we declared the selector.
+
+- For every type selector (any tag, like a, div, p, span) or ::pseudo-element it will give 1 point to the declaration.
+- For every class selector (.active) or attribute selector, it will give 10 points to the declaration.
+- For every id selector (#id), it will give 100 points, nice!
+- For every style added inline (style="{color: red;}"), it will give an impressive 1000 points!
+
+Now play for a bit and check how many points are per declaration on our previous example.  You'll see that the one that uses color: grey has the highest score: 32 (3 class selectors + 2 type selectors = 32 total points).  That's css specificity!!
+
+## Cascading & Inheritance
+
 
 
 
