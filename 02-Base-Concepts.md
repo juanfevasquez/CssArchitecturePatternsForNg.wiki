@@ -25,7 +25,7 @@ Our main concept to learn is specificity:
 
 Have you ever wondered how css makes the decision on what styles to apply when there are different declarations pointing to the same object?
 
-Let's see the following piece of html:
+Let's see the following piece of html (you can check the [pen here](https://codepen.io/juanfevasquez/pen/BxoLzR) *spoiler alert though):
 ```html
 <ul class="menu-list">
   <li class="menu-item">
@@ -71,6 +71,11 @@ Now play for a bit and check how many points are per declaration on our previous
 
 ## Cascading & Inheritance
 
+Not every decision css makes about what style to apply is based sorely on specificity.  There are more things here.
+One is Cascading.  Cascading is a concept completely related to how you write your css, meaning, the further down a declaration is in your stylesheet, the stronger it becomes.  
+And Inheritance means that if I had previously added some styles to a particular element, these won't disappear.  They will be part of the element forever because they start to inherit **everything** you throw at them.
+
+Let's check cascading in action from the same [codepen](https://codepen.io/juanfevasquez/pen/BxoLzR) I created
 
 
 
