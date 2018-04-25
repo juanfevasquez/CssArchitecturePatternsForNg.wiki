@@ -23,6 +23,22 @@ Our main concept to learn is specificity:
 
 ## CSS Specificity.  
 
+Have you ever wondered how css makes the decision on what styles to apply when there are different declarations pointing to the same object?
+Let's see the following piece of html:
+```html
+<ul class="menu-list">
+  <li class="menu-item">
+    <a class="link active">Home</a>
+  </li>
+  <li class="menu-item">
+    <a class="link">Services</a>
+  </li>
+  <li class="menu-item">
+    <a class="link">Contact</a>
+  </li>
+</ul>
+```
+
 
 
 
