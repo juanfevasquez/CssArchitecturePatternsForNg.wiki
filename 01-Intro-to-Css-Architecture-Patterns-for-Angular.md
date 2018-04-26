@@ -16,10 +16,10 @@ Remember, you want to create CSS that is:
 
 Let's begin:
 
-* 01 - [CSS base concepts(Repaint, Reflow, Specificity)]()
-* 02 - [Base concepts of working with styles in Angular]()
-* 03 - [Naming Conventions]()
-* 04 - [ITCSS Architecture]()
+* [CSS base concepts(Repaint, Reflow, Specificity)]()
+* [Base concepts of working with styles in Angular]()
+* [Naming Conventions]()
+* [ITCSS Architecture]()
 
 
 [Next: CSS base concepts](https://github.com/juanfevasquez/CssArchitecturePatternsForNg/wiki/02-Base-Concepts)
