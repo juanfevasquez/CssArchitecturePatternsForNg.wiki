@@ -114,7 +114,7 @@ Next is p.par again, saying it should be red.  But it is repeated. And it has th
 The same would happen if had the declarations separated on different <style> tags, check this [pen](https://codepen.io/juanfevasquez/pen/OZXYyX)
 
 ## Inheritance
-As I mentioned, the elements start inheriting everything you throw at them.  So if there are several declarations that point to the same paragraph element, how can css decide what rule to apply?  Actually, what css has done is apply all the rules to the same element.  The final rule that applies is based on cascading and specificity.  That's why you see that one rule starts to cancel another rule until the one furthest down the stylesheet of the one with more specificity score, wins.
+As I mentioned, the elements start inheriting everything you throw at them.  So if there are several declarations that point to the same paragraph element, how can css decide what rule to apply?  Actually, what css does is to apply all the rules to the same element.  That's why you see that one rule starts to cancel another rule until the one furthest down the stylesheet of the one with more specificity score, wins.
 
 ![Inherited-rules-css](https://github.com/juanfevasquez/CssArchitecturePatternsForNg/blob/master/resources/inheritance-canceled-css.png)
 
