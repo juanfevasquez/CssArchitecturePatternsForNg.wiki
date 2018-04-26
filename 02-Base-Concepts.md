@@ -120,4 +120,4 @@ As I mentioned, the elements start inheriting everything you throw at them.  So 
 
 
 
-[Next Chapter](https://github.com/juanfevasquez/CssArchitecturePatternsForNg/wiki/03-Naming-Conventions)
+[Next Chapter](https://github.com/juanfevasquez/CssArchitecturePatternsForNg/wiki/03-Working-with-styles-in-Angular)
