@@ -16,8 +16,8 @@ Remember, you want to create CSS that is:
 
 Let's begin:
 
-* [CSS base concepts(Repaint, Reflow, Specificity)]()
-* [Base concepts of working with styles in Angular]()
+* [CSS base concepts(Specificity, Cascading, Inheritance)](https://github.com/juanfevasquez/CssArchitecturePatternsForNg/wiki/02-Base-Concepts)
+* [Working with styles in Angular]()
 * [Naming Conventions]()
 * [ITCSS Architecture]()
 
